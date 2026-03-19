@@ -1,0 +1,39 @@
+Parsed arguments:
+Device: auto
+Model config file: checkpoints/params.json
+Model path: checkpoints/wam_mit.pth
+Dataset config file: /mnt/beegfs/ssd/mirror/projects/water_marking/MaskWM/data/configs/dataset/coco2014val.yaml
+Image ID save path: /mnt/beegfs/ssd/mirror/projects/water_marking/MaskWM/data/configs/test/coco_val_6.json
+Distortions: Combined([Jpeg(60), GF(1,3), GN(0,0.05), MF(3), SP(0.05), Resize(0.5), BrightnessAdjustment((0.7, 1.3)), ContrastAdjustment((0.7, 1.3)), HueAdjustment((-0.1,0.1)), SaturationAdjustment((0.7, 1.3))])
+Random seed: 6
+
+Num workers: 0
+Skip global eval: True
+
+Subset <= 5% mask len: 800
+Subset <= 10% mask len: 800
+Subset <= 20% mask len: 800
+Subset <= 30% mask len: 800
+Subset <= 40% mask len: 800
+Subset <= 50% mask len: 800
+Subset <= 60% mask len: 800
+Subset <= 70% mask len: 800
+Subset <= 80% mask len: 800
+Subset <= 90% mask len: 800
+Subset <= 95% mask len: 800
+Subset <= 100% mask len: 800
+=================================================
+Subsets mean result: {'psnr': 38.1461010770003, 'ssim': 0.9784027368264894, 'lpips': 0.02999638675241537, 'acc': 0.932578125, 'iou_1': 0.6773304850102401, 'iou_0': 0.7353507367032034, 'fid': 12.94763469696045}
+Execution time: 487.81 seconds
+Subset <= 5% mask result: {'psnr': 38.58264241695404, 'ssim': 0.9804039109498263, 'lpips': 0.02993870533304289, 'acc': 0.64375, 'iou_1': 0.27781323333081676, 'iou_0': 0.974529380723834, 'fid': 12.940672397613525}
+Subset <= 10% mask result: {'psnr': 38.233668494224545, 'ssim': 0.9792314417660236, 'lpips': 0.030034576908510646, 'acc': 0.81765625, 'iou_1': 0.48958262666095836, 'iou_0': 0.945418695434928, 'fid': 12.786108016967773}
+Subset <= 20% mask result: {'psnr': 38.08061809062958, 'ssim': 0.9782162272185088, 'lpips': 0.029650058309198358, 'acc': 0.90515625, 'iou_1': 0.5939774929484701, 'iou_0': 0.9191953151673079, 'fid': 12.932992935180664}
+Subset <= 30% mask result: {'psnr': 38.13421175479889, 'ssim': 0.9781547053903341, 'lpips': 0.029851731595699676, 'acc': 0.9391796875, 'iou_1': 0.6493202620366355, 'iou_0': 0.8867645708471537, 'fid': 12.507657527923584}
+Subset <= 40% mask result: {'psnr': 37.9683739900589, 'ssim': 0.9777028486132622, 'lpips': 0.029953042565030046, 'acc': 0.9652734375, 'iou_1': 0.6836196009205014, 'iou_0': 0.8493499505519867, 'fid': 13.106353759765625}
+Subset <= 50% mask result: {'psnr': 37.879210114479065, 'ssim': 0.9767235972732305, 'lpips': 0.03045181192079326, 'acc': 0.9762890625, 'iou_1': 0.7046331930025918, 'iou_0': 0.8088493879511952, 'fid': 13.584454536437988}
+Subset <= 60% mask result: {'psnr': 37.880154337883, 'ssim': 0.9767153175175189, 'lpips': 0.030568752071412745, 'acc': 0.9858203125, 'iou_1': 0.7391784881154309, 'iou_0': 0.7719841057807207, 'fid': 13.43144178390503}
+Subset <= 70% mask result: {'psnr': 37.97074978351593, 'ssim': 0.9776883921772241, 'lpips': 0.02996688329032622, 'acc': 0.989921875, 'iou_1': 0.7707153889702022, 'iou_0': 0.7315859980508685, 'fid': 12.956700801849365}
+Subset <= 80% mask result: {'psnr': 38.12897652149201, 'ssim': 0.9781644557416439, 'lpips': 0.029889583062613384, 'acc': 0.989609375, 'iou_1': 0.7770362822850438, 'iou_0': 0.662655562441796, 'fid': 12.681504726409912}
+Subset <= 90% mask result: {'psnr': 38.079618787765504, 'ssim': 0.9781899780780077, 'lpips': 0.02963931290025357, 'acc': 0.9922265625, 'iou_1': 0.8002629907955998, 'iou_0': 0.5828941516543273, 'fid': 12.990293502807617}
+Subset <= 95% mask result: {'psnr': 38.23129604339599, 'ssim': 0.979208603054285, 'lpips': 0.03008808780257823, 'acc': 0.9927734375, 'iou_1': 0.81575993505714, 'iou_0': 0.4612893363554031, 'fid': 12.648158073425293}
+Subset <= 100% mask result: {'psnr': 38.58369258880615, 'ssim': 0.9804333641380072, 'lpips': 0.029924095269525424, 'acc': 0.99328125, 'iou_1': 0.8260663259994908, 'iou_0': 0.22969238547892018, 'fid': 12.805278301239014}
